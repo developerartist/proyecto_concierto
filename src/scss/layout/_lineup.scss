@@ -1,0 +1,58 @@
+@use 'base/variables' as b;
+@use 'base/mixins' as m;
+
+
+.lineup{
+    background-color: b.$rosa;
+    h3, .dia{
+        text-align: center;
+        color: b.$blanco;
+    }
+    .dia{
+        font-size: 3rem;
+        text-transform: uppercase;
+    }
+}
+
+.escenarios-contenedor{
+    @include m.contenedor;
+    @include m.tablet{
+        @include m.grid(2);
+    }
+}
+
+.escenario{
+    padding-top: 2rem;
+    .nombre-escenario{
+        font-size: 3rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-align: center;
+    }
+}
+.calendario{
+    @include m.resetear-lista;
+    
+    li{
+        padding: 2.5rem;
+        font-weight: 700;
+        font-size: 1.5rem;
+        span{
+            font-weight: 400;
+        }
+    }
+}
+
+.bg-amarillo{
+    background-color: b.$amarillo;
+    li:nth-child(odd){
+        background-color: #ddbf00;
+    }
+}
+
+.bg-verde{
+    background-color: b.$verde;
+    li:nth-child(odd){
+        background-color: #317b77;
+    }
+}
